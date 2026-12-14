@@ -1,5 +1,6 @@
 import os
 
+# The one message we wish we could unsend, written verbatim to the entry file.
 LINE = "I love you too. Sorry, wrong person, that was meant for Emma."
 
 
